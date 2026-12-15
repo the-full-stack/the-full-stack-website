@@ -217,7 +217,7 @@ How do you avoid recomputation during retraining?
 
 -   The first mention of feature stores came from [this Uber blog post
 describing their ML platform,
-Michelangelo](https://eng.uber.com/michelangelo-machine-learning-platform/).
+Michelangelo](https://www.uber.com/blog/michelangelo-machine-learning-platform/).
 They had an offline training process and an online prediction
 process, so they built an internal feature store for both
 processes to be in sync.
@@ -372,6 +372,8 @@ similar concept. You can leverage composable rules (e.g., all
 sentences that have the term "amazing" are positive sentiments)
 that allow you to quickly label data faster than if you were to
 treat every data point the same.
+
+For a current side by side of labeling platforms, see [Data Labeling Tools Compared](https://dataannotationtools.com/data-labeling-tools).
 
 In conclusion, try to avoid labeling using techniques like
 self-supervised learning. If you can't, use labeling software and
