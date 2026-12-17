@@ -284,3 +284,20 @@ Thunder Compute,H100 (80 GB),Hopper,1,80,4,32,1.38,2.19,,
 Thunder Compute,H100 (80 GB),Hopper,2,160,8,64,4.38,2.19,,
 Thunder Compute,H100 (80 GB),Hopper,4,320,60,480,11.56,2.89,,
 Thunder Compute,H100 (80 GB),Hopper,8,640,120,960,23.12,2.89,,
+CloudRift,RTX 5090 (32 GB),Blackwell,1,32,7,50,0.65,0.65,,rtx59-7-50-400-ec.1
+CloudRift,RTX 5090 (32 GB),Blackwell,4,128,28,200,2.60,0.65,,rtx59-7-50-400-ec.4
+CloudRift,RTX 4090 (24 GB),Ada Lovelace,1,24,18,80,0.36,0.36,,rtx49-18-80-450-kn-packed.1
+CloudRift,RTX 4090 (24 GB),Ada Lovelace,5,120,90,400,1.80,0.36,,rtx49-18-80-450-kn-packed.5
+CloudRift,L40S (48 GB),Ada Lovelace,1,48,11,227,0.65,0.65,,l40s-24c-kn.1
+CloudRift,L40S (48 GB),Ada Lovelace,8,384,88,1814,5.20,0.65,,l40s-24c-kn.8
+CloudRift,RTX PRO 6000 (96 GB),Blackwell,1,96,7,72,1.99,1.99,,rtxpro6000-7-72-750-xam.1
+CloudRift,RTX PRO 6000 (96 GB),Blackwell,2,192,14,144,3.98,1.99,,rtxpro6000-7-72-750-xam.2
+CloudRift,A100 (40 GB),Ampere,1,40,30,100,1.49,1.49,,a100-40gb-30-100-1000-generic.1
+CloudRift,A100 (40 GB),Ampere,8,320,240,800,11.92,1.49,,a100-40gb-30-100-1000-generic.8
+CloudRift,H200 NVL (141 GB),Hopper,1,141,31,96,3.50,3.50,,h200-31-96-700-xa-packed.1
+CloudRift,V100 (16 GB),Volta,1,16,6,52,0.25,0.25,,v100-6-52-400-generic.1
+CloudRift,V100 (16 GB),Volta,8,128,48,416,2.00,0.25,,v100-6-52-400-generic.8
+CloudRift,V100 (32 GB),Volta,1,32,4,85,0.28,0.28,,v100-5-85-800-generic.1
+CloudRift,V100 (32 GB),Volta,16,512,80,1360,4.64,0.29,,v100-5-85-800-generic.16
+CloudRift,MI350X (288 GB),CDNA 4,1,288,15,200,4.00,4.00,,mi350x-15-250-1000-gv.1
+CloudRift,MI350X (288 GB),CDNA 4,8,2304,120,1600,32.00,4.00,,mi350x-15-250-1000-gv.8
