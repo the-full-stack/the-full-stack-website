@@ -94,6 +94,14 @@ Dataoorts,A100 (80 GB),Ampere,8,80,200-240,1200-1600,4.40,0.55,,gc2.a100-80-8
 Dataoorts,H100 (80 GB),Hopper,1,80,20-26,150-200,0.69,0.69,,gc2.h100-80-1
 Dataoorts,H100 (80 GB),Hopper,8,80,188-208,1200-1600,5.52,0.69,,gc2.h100-80-8
 Dataoorts,GH200 (96 GB),Grace-Hopper,1,96,30-36,150-200,0.88,0.88,,gc2.gh200-96-1
+EverXCloud,B300 (270 GB),Blackwell Ultra,1,270,32,388,7.70,7.70,5.18,everxcloud-b300
+EverXCloud,B200 (180 GB),Blackwell,1,180,30,170,7.92,7.92,,everxcloud-b200
+EverXCloud,H200 (141 GB),Hopper,1,141,44,170,5.64,5.64,,everxcloud-h200
+EverXCloud,H100 SXM (80 GB),Hopper,1,80,30,120,4.30,4.30,,everxcloud-h100-sxm
+EverXCloud,H100 PCIe (80 GB),Hopper,1,80,28,180,3.41,3.41,,everxcloud-h100-pcie
+EverXCloud,RTX PRO 6000 (96 GB),Blackwell,1,96,30,90,2.45,2.45,,everxcloud-rtx-pro-6000
+EverXCloud,A100 PCIe (80 GB),Ampere,1,80,28,120,1.77,1.77,,everxcloud-a100-pcie
+EverXCloud,RTX 5090 (32 GB),Blackwell,1,32,20,24,0.90,0.90,0.45,everxcloud-rtx-5090
 Exoscale,A30 (24 GB),Ampere,1,24,12,56,1.22,1.22,,GPU SMALL
 Exoscale,A30 (24 GB),Ampere,2,48,16,90,1.79,1.79,,GPU MEDIUM 
 Exoscale,A30 (24 GB),Ampere,3,72,24,120,2.366,2.366,,GPU LARGE
